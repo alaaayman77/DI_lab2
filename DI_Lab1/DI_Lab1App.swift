@@ -9,9 +9,10 @@ import SwiftUI
 
 @main
 struct DI_Lab1App: App {
+    let factory = MovieModuleFactory(container: DIContainer.shared)
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            factory.makeMovieView()
         }
     }
 }

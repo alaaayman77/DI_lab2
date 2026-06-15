@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		5F9301082FE0198A00D46D35 /* Swinject in Frameworks */ = {isa = PBXBuildFile; productRef = 5F9301072FE0198A00D46D35 /* Swinject */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		5F91830D2FDE9ADB0042F471 /* DI_Lab1.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DI_Lab1.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +27,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				5F9301082FE0198A00D46D35 /* Swinject in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +70,7 @@
 			);
 			name = DI_Lab1;
 			packageProductDependencies = (
+				5F9301072FE0198A00D46D35 /* Swinject */,
 			);
 			productName = DI_Lab1;
 			productReference = 5F91830D2FDE9ADB0042F471 /* DI_Lab1.app */;
@@ -94,6 +100,9 @@
 			);
 			mainGroup = 5F9183042FDE9ADB0042F471;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				5F9301062FE0198A00D46D35 /* XCRemoteSwiftPackageReference "Swinject" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 5F91830E2FDE9ADB0042F471 /* Products */;
 			projectDirPath = "";
@@ -324,6 +333,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		5F9301062FE0198A00D46D35 /* XCRemoteSwiftPackageReference "Swinject" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Swinject/Swinject.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.10.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		5F9301072FE0198A00D46D35 /* Swinject */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5F9301062FE0198A00D46D35 /* XCRemoteSwiftPackageReference "Swinject" */;
+			productName = Swinject;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 5F9183052FDE9ADB0042F471 /* Project object */;
 }

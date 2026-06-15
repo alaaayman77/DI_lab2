@@ -8,17 +8,25 @@
 import SwiftUI
 
 struct ContentView: View {
+    @StateObject var model : MovieViewModel
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
+        NavigationStack {
+                List(model.movies, id: \.id) { movie in
+                        Text(movie.title)
+                    }
+                    .navigationTitle("Movies")
+                    .task {
+                        do {
+                            try await model.loadMovies()
+                        } catch {
+                            print("Error: \(error)")
+                        }
+                    }
+                }
     }
 }
-
 #Preview {
-    ContentView()
+    let factory = MovieModuleFactory(container: DIContainer.shared)
+       factory.makeMovieView()
 }
+
